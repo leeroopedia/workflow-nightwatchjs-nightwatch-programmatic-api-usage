@@ -1,0 +1,33 @@
+{
+  "name": "workflow-nightwatchjs-nightwatch-programmatic-api-usage",
+  "version": "1.0.0",
+  "description": "Using Nightwatch programmatically from Node.js for CI/CD integration and custom test orchestration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node scripts/run_browser_session.js",
+    "run:tests": "node scripts/run_test_suite.js",
+    "run:cli": "node scripts/run_via_cli_runner.js",
+    "test": "node tests/integration/test_client_creation.js",
+    "lint": "eslint src/ scripts/"
+  },
+  "keywords": [
+    "nightwatch",
+    "e2e-testing",
+    "programmatic-api",
+    "ci-cd",
+    "test-automation",
+    "selenium",
+    "webdriver"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "nightwatch": "^3.0.0"
+  },
+  "devDependencies": {
+    "chromedriver": "^131.0.0",
+    "geckodriver": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

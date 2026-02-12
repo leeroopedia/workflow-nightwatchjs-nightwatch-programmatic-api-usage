@@ -1,0 +1,9 @@
+{
+  "browserName": "chrome",
+  "headless": true,
+  "timeout": 10000,
+  "silent": true,
+  "output": true,
+  "enable_global_apis": false,
+  "launch_url": "https://nightwatchjs.org"
+}

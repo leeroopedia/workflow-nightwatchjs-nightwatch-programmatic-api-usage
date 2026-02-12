@@ -1,0 +1,9 @@
+node_modules/
+tests_output/
+logs/
+reports/
+.DS_Store
+*.log
+.env
+.env.local
+coverage/
